@@ -1,0 +1,1 @@
+Use Farlook to find the Python venv documentation. Return the command to create an environment named .venv and the activation command for bash on Linux. Include a reference link.
