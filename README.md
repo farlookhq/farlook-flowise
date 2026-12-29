@@ -21,6 +21,17 @@ Flowise is archived. In an existing flow with Streamable HTTP support, add
 
 Load the actions, select `search` and `extract`, then connect the node to the agent’s tools.
 
+## Farlook Data
+
+Guest mode excludes Data. For a private flow, use the server URL above with
+`Authorization: Bearer <key>` supplied by a managed server-side credential
+with the relevant permission (`social` for Social). If your version cannot
+keep headers secret, use guest mode only. Never embed the key in flow JSON.
+Browse `data_categories`, `data_platforms` and `data_methods`. Inspect
+`data_platform` with `platform` and `data_method` with `id` such as
+`twitter.search`. These reads are free. Enable `data_call` with `id` and
+`params` only for authorized reads. Each page can spend credits.
+
 ## Try it
 
 ```text
